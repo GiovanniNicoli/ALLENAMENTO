@@ -1,0 +1,5 @@
+{
+  "name": "Real-Time Training Calendar",
+  "description": "A shared, real-time calendar for team members to manage their attendance for weekly training sessions. Changes are saved instantly using Firebase, allowing everyone to see the latest status.",
+  "requestFramePermissions": []
+}
